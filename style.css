@@ -164,11 +164,11 @@ h1,h2,h3,p,blockquote{margin:0}
 .cols i:nth-child(2){background:none}
 .cols i:nth-child(2)::before{content:"";position:absolute;left:0;right:0;top:max(calc(var(--k)*7.4),5.9rem);bottom:0;border-radius:calc(var(--k)*19.25) calc(var(--k)*19.25) 0 0;background:radial-gradient(60% 45% at 50% 22%,rgba(150,225,120,.42),transparent 70%),linear-gradient(#00552a,#0a6e37 70%,#0d7a3c);box-shadow:inset 0 0 0 calc(var(--k)*.55) rgba(255,255,255,.14)}
 .cols i::after{content:"";position:absolute;inset:auto 0 0;height:calc(var(--k)*9.5);background:linear-gradient(#eef5e2,#d9e7c3);z-index:1}
-.tag{position:absolute;left:0;right:0;top:calc(var(--k)*8.1);text-align:center;z-index:4;color:var(--g8);line-height:1.02;display:grid;justify-items:center;rotate:-2.5deg}
+.tag{position:absolute;left:0;right:0;top:calc(var(--k)*8.1);text-align:center;z-index:4;color:var(--g8);line-height:1.02;display:grid;justify-items:center}
 .tag span{font-family:"Send Flowers",cursive;font-size:calc(var(--k)*3.3);color:var(--g6);-webkit-text-stroke:.5px currentColor;line-height:1}
 .tag span{margin-bottom:calc(var(--k)*.55)}
 .tag b{line-height:1.13;font-weight:800;text-transform:uppercase;font-size:calc(var(--k)*2.85);letter-spacing:-.015em}
-.tag .hl{font-style:normal;display:inline-block;color:#fff;background:linear-gradient(100deg,#01a84a,#0a8f42);padding:0 .32em .04em;margin:.08em 0 0;border-radius:.18em .5em .26em .55em/.5em .2em .55em .24em;rotate:-1.5deg;box-shadow:0 .14em 0 rgba(0,71,31,.25)}
+.tag .hl{font-style:normal;display:inline-block;color:#fff;background:linear-gradient(100deg,#01a84a,#0a8f42);padding:.02em .4em .06em;margin:.1em 0 0;border-radius:.3em;box-shadow:0 .12em 0 rgba(0,71,31,.22)}
 .tag small{font-size:calc(var(--k)*.95);font-weight:600;margin-top:calc(var(--k)*.55)}
 .hs2 .tag{top:calc(var(--k)*9.6)}
 .hs2 .tag b{font-size:calc(var(--k)*4.1);color:#fff}
